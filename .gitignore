@@ -1,0 +1,86 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+3lc-env/
+
+# Windows Python virtualenv layout (present in this repo)
+3lc-env/Include/
+3lc-env/Lib/
+3lc-env/Scripts/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs and wheels
+pip-log.txt
+pip-delete-this-directory.txt
+*.whl
+
+# PyTorch / model artifacts
+*.pt
+*.ckpt
+*.h5
+*.model
+
+# Large dataset / training outputs (do not commit)
+train128/
+test128/
+content/
+
+# 3LC local cache / data (user-specific)
+AppData/Local/3LC/
+3LC/
+.3lc/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.pydevproject
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and reporting
+*.log
+logs/
+debug.log
+
+# Test / coverage
+.coverage
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+
+# Type check / lint caches
+.mypy_cache/
+.pylint.d/
+
+# Others
+Pipfile.lock
